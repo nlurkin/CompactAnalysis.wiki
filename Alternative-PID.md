@@ -1,3 +1,22 @@
+# Assessment
+* Work on MC sample k2pi.
+* Use only correctly associated events:
+* For the events correctly associated, check if the pi track selected is the correct one
+* Count the number of events selected by the pid.
+
+## Event asociation
+For each event, try to associate MC tracks to reconstructed tracks:
+
+    For each mc track
+       For each reconstructed track
+          compute the magnitude of the difference of momentum
+       End
+    End
+
+* If the difference is smaller than 2e-5, consider correct association.
+* If more that 1 correct association or no association for a mc particle, discard the event for the comparison.
+* xx.xxx% of events are correctly associated
+
 # Test1
 Use 3 valid tracks: t1, t2, t3
 Try 3 combination:
