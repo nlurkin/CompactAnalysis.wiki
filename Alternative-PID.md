@@ -43,3 +43,10 @@ Try 3 combination:
 * For each combination assign the charged pi mass to one of the tracks and an electron mass to the others. (build TLorentzVector v1=(t1,me), v2=(t2,me), v3=(t3,mpi) and cycle the mpi)
 * For each combination build the pi0 invariant mass. (mpi^2 = |v1+v2+g|^2)
 * Select the combination with the smallest |mpi - M_pi^0| difference as the correct one.
+
+#
+    |                    k2pi                   |                 kmu3                  |  
+    |     Correct ID      |      Selected       |     Correct ID    |     Selected      |  
+    |   New    |   Old    |   New    |   Old    |   New   |   Old   |   New   |   Old   |  
+    | 18079640 | 18853186 | 20585851 | 20090961 | 3374555 | 4078883 | 4589585 | 4503461 | 
+    | 95.18%   | 99.25%   |                     | 82.19%  | 99.34%  |                   |
