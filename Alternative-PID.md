@@ -1,5 +1,5 @@
 # Assessment
-* Work on MC sample k2pi.
+* Work on MC sample k2pi and kmu3.
 * Use only correctly associated events:
 * For the events correctly associated, check if the pi track selected is the correct one
 * Count the number of events selected by the pid.
