@@ -15,8 +15,13 @@ For each event, try to associate MC tracks to reconstructed tracks:
 
 * If the difference is smaller than 2e-5, consider correct association.
 * If more that 1 correct association or no association for a mc particle, discard the event for the comparison.
-* xx.xxx% of events are correctly associated
 
+#
+     |        k2pi        |        kmu3        |  
+     |   good   |   bad   |   good   |   bad   |  
+     | 62784753 | 3907109 | 14262899 | 1207425 | 
+     | 94.14%   | 5.85%   | 92.20%   | 7.80%   |
+    
 # Test1
 Use 3 valid tracks: t1, t2, t3
 Try 3 combination:
@@ -24,6 +29,12 @@ Try 3 combination:
 * For each combination build the di-electron invariant mass. (mee^2 = |v1+v2|^2)
 * Select the combination with the lowest di-electron invariant mass as the correct one.
 
+#
+    |                    k2pi                   |                 kmu3                  |  
+    |     Correct ID      |      Selected       |     Correct ID    |     Selected      |  
+    |   New    |   Old    |   New    |   Old    |   New   |   Old   |   New   |   Old   |  
+    | 30464436 | 30403834 | 33345931 | 32490051 | 6614981 | 6840616 | 7735162 | 7574807 | 
+    | 99.28%   | 99.08%   |                     | 95.91%  | 99.18%  |                   |
 
 # Test2
 Use loose cluster cut to identify 1 single cluster and build a photon with it (g).
