@@ -36,6 +36,10 @@ Try 3 combination:
     | 30464436 | 30403834 | 33345931 | 32490051 | 6614981 | 6840616 | 7735162 | 7574807 | 
     | 99.28%   | 99.08%   |                     | 95.91%  | 99.18%  |                   |
 
+    |   Selected Data    |
+    |   New    |   Old   | 
+    | 57401885 | 5883963 | 
+
 # Test2
 Use loose cluster cut to identify 1 single cluster and build a photon with it (g).
 Use 3 valid tracks: t1, t2, t3
@@ -50,3 +54,7 @@ Try 3 combination:
     |   New    |   Old    |   New    |   Old    |   New   |   Old   |   New   |   Old   |  
     | 18079640 | 18853186 | 20585851 | 20090961 | 3374555 | 4078883 | 4589585 | 4503461 | 
     | 95.18%   | 99.25%   |                     | 82.19%  | 99.34%  |                   |
+
+    |   Selected Data   |
+    |   New   |   Old   | 
+    | 5856025 | 3343462 | 
