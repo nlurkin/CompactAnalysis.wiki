@@ -58,3 +58,24 @@ Try 3 combination:
     |   Selected Data   |
     |   New   |   Old   | 
     | 5856025 | 3343462 | 
+
+# Test3
+Use loose cluster cut to identify 1 single cluster and build a photon with it (g).
+Use 3 valid tracks: t1, t2, t3
+Pi must be same sign as beam. Identify track with charge opposite to beam and assign it electron mass ve.
+Try 2 combination:
+* For each combination assign the charged pi mass to one of the tracks and an electron mass to the other. (build TLorentzVector v1=(t1,me), v2=(t2,mpi) and cycle the mpi)
+* For each combination build the pi0 invariant mass. (mpi^2 = |ve+v1+g|^2)
+* For each combination build the k invariant mass. (mk^2 = |ve+v1+g+v2|^2)
+* Select combination if mpi < (Mpi0+pi0Limit) && mk < (Mk+kLimit)
+
+#
+    |                    k2pi                   |                 kmu3                  |  
+    |     Correct ID      |      Selected       |     Correct ID    |     Selected      |  
+    |   New    |   Old    |   New    |   Old    |   New   |   Old   |   New   |   Old   |  
+    | 18079640 | 18853186 | 20585851 | 20090961 | 3374555 | 4078883 | 4589585 | 4503461 | 
+    | 95.18%   | 99.25%   |                     | 82.19%  | 99.34%  |                   |
+
+    |   Selected Data   |
+    |   New   |   Old   | 
+    | 5856025 | 3343462 | 
