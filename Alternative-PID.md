@@ -90,18 +90,24 @@ Do as many cuts as possible before PID. After PID:
 * Cluster tight cuts 
 * Reconstructed Pi0 mass cut
 * Reconstructed Kaon mass cut
+
+
 #
-    |                  |        k2pi      |                 kmu3                  |  
-    | Global Counters (normalized to Total events)          | 
-    | Total events     | 98459128 | 100   | 
-    | Pass preliminary | 10038390 | 10.20 | 
-    | Identified       | 9940824  | 10.10 | 
-    | Associated       | 9508858  | 9.66  | 
-    | Pass with ID     |6829009   |6.94   | 
-    | ID categories (normalized to Associated) |
-    | No ID            | 2390     | 0.025 |
-    | Good ID          | 9416340  | 99.03 |
-    | Wrong ID         | 1032     | 0.01  |
-    | Many ID          | 95176    | 1.00  |
-    | Pass good ID     | 6424934  | 67.57 |
-    | Pass wrong ID    | 404075   | 4.25  |
+    |                  |        k2pi      |        kmu3      | 
+    |--------------------------------------------------------| 
+    |      Global Counters (normalized to Total events)      | 
+    |--------------------------------------------------------|
+    | Total events     | 98459128 | 100   | 24405228 | 100   | 
+    | Pass preliminary | 10038390 | 10.20 | 65286    | 0.27  |
+    | Identified       | 9940824  | 10.10 | 61951    | 0.25  |
+    | Associated       | 9508858  | 9.66  | 61203    | 0.25  |
+    | Pass with ID     |6829009   |6.94   | 14090    | 0.06  |
+    |--------------------------------------------------------|
+    |        ID categories (normalized to Associated)        |
+    |--------------------------------------------------------|
+    | No ID            | 2390     | 0.025 | 290      | 0.47  |
+    | Good ID          | 9416340  | 99.03 | 58014    | 94.79 | 
+    | Wrong ID         | 1032     | 0.01  | 75       | 0.12  | 
+    | Many ID          | 95176    | 1.00  | 3045     | 4.98  |
+    | Pass good ID     | 6424934  | 67.57 | 13295    | 21.72 |
+    | Pass wrong ID    | 404075   | 4.25  | 795      | 1.30  |
