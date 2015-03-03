@@ -79,3 +79,29 @@ Try 2 combination:
     |   Selected Data   |
     |   New   |   Old   | 
     | 4559218 | 3343462 | 
+
+# Test4
+???
+
+# Test5
+Same PID as test3.  
+Do as many cuts as possible before PID. After PID: 
+* (Bad electron cluster)
+* Cluster tight cuts 
+* Reconstructed Pi0 mass cut
+* Reconstructed Kaon mass cut
+#
+    |                  |        k2pi      |                 kmu3                  |  
+    | Global Counters (normalized to Total events)          | 
+    | Total events     | 98459128 | 100   | 
+    | Pass preliminary | 10038390 | 10.20 | 
+    | Identified       | 9940824  | 10.10 | 
+    | Associated       | 9508858  | 9.66  | 
+    | Pass with ID     |6829009   |6.94   | 
+    | ID categories (normalized to Associated) |
+    | No ID            | 2390     | 0.025 |
+    | Good ID          | 9416340  | 99.03 |
+    | Wrong ID         | 1032     | 0.01  |
+    | Many ID          | 95176    | 1.00  |
+    | Pass good ID     | 6424934  | 67.57 |
+    | Pass wrong ID    | 404075   | 4.25  |
