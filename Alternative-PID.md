@@ -111,3 +111,12 @@ Do as many cuts as possible before PID. After PID:
     | Many ID          | 95176    | 1.00  | 3045     | 4.98  || 54565     | /    |
     | Pass good ID     | 6424934  | 67.57 | 13295    | 21.72 || /         | /    |
     | Pass wrong ID    | 404075   | 4.25  | 795      | 1.30  || /         | /    |
+
+# Test6
+Same as before but with E/p identification to get reference numbers
+
+# Test7
+Optimise pid cuts: 
+
+* m_pi0 < (MPi0+0.010)
+* |m_K| < (MK + 0.1)
